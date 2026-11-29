@@ -5,15 +5,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Shadewell Blinds - Toronto's boutique window blinds and shades company. Style and practicality living happily ever after since 1969.">
+    content="Solenne Home - Toronto's boutique window fashion studio. Custom blinds, curtains, motorization and home accents, made to measure and professionally installed.">
   <meta name="keywords"
-    content="window blinds, shades, window treatments, custom blinds, Toronto blinds, professional installation">
-  <title>Shadewell Blinds - Every Window Has a Story</title>
+    content="Solenne Home, window blinds, curtains, drapery, motorized blinds, home accents, Toronto, professional installation">
+  <title>Solenne Home - Every Window Has a Story</title>
   <link rel="icon" type="image/x-icon" href="/img/logos/favicon.ico">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap"
     rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -53,19 +53,65 @@
   <header>
     <nav class="container">
       <div class="logo">
-        <a href="/">
-          <img src="img/logos/image002.png" alt="Shadewell Blinds" width="auto">
+        <a href="/" class="brand-wordmark" aria-label="Solenne Home">
+          <span class="brand-name">SOLENNE</span>
+          <span class="brand-sub">HOME</span>
         </a>
       </div>
       <ul class="nav-links" id="navbarNav">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#about">Our Story</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="/" class="active">Home</a></li>
+        <li class="has-dropdown">
+          <a href="products.html#blinds">Blinds</a>
+          <ul class="nav-dropdown">
+            <li class="dropdown-all"><a href="products.html#blinds">All Blinds</a></li>
+            <li><a href="products.html#zebra">Zebra</a></li>
+            <li><a href="products.html#roller">Roller</a></li>
+            <li><a href="products.html#screen-roller">Screen Roller</a></li>
+            <li><a href="products.html#roman-blinds">Roman Blinds</a></li>
+            <li><a href="products.html#motorized-blinds">Motorized Blinds</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="products.html#curtains">Curtains</a>
+          <ul class="nav-dropdown">
+            <li class="dropdown-all"><a href="products.html#curtains">All Curtains</a></li>
+            <li><a href="products.html#sheer">Sheer</a></li>
+            <li><a href="products.html#drapery">Drapery</a></li>
+            <li><a href="products.html#decorative-drapery">Decorative Drapery</a></li>
+            <li><a href="products.html#motorized-curtains">Motorized Curtains</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="products.html#motorization">Motorization</a>
+          <ul class="nav-dropdown">
+            <li class="dropdown-all"><a href="products.html#motorization">All Motorization</a></li>
+            <li><a href="products.html#motorized-products">Motorized Products</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="products.html#home-accents">Home Accents</a>
+          <ul class="nav-dropdown">
+            <li class="dropdown-all"><a href="products.html#home-accents">All Home Accents</a></li>
+            <li><a href="products.html#natural-stone-art">Natural Stone Art</a></li>
+            <li><a href="products.html#custom-cushions">Custom Cushions</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="gallery.html">Projects</a>
+          <ul class="nav-dropdown">
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="contact.html">Contact Us</a>
+          <ul class="nav-dropdown">
+            <li class="dropdown-all"><a href="contact.html">Contact Us</a></li>
+            <li><a href="contact.html#map">Google Maps</a></li>
+          </ul>
+        </li>
       </ul>
-      <a href="contact.html" class="cta-button">Get Free Quote</a>
-      <button class="mobile-menu-toggle" type="button">
+      <a href="contact.html" class="cta-button">Get Quote</a>
+      <button class="mobile-menu-toggle" type="button" aria-label="Open menu">
         <span>☰</span>
       </button>
     </nav>
@@ -181,51 +227,46 @@
       </div>
     </section>
 
-    <section class="services" id="services">
+    <section class="services" id="how-it-works">
       <div class="container">
         <div class="section-header">
-          <h2>How Easy Is It?</h2>
+          <span class="eyebrow">Simple from start to finish</span>
+          <h2>How It Works</h2>
         </div>
         <div class="services-grid">
           <article class="service-card">
             <div class="service-number">1</div>
             <div class="service-image">
-              <img src="img/services/Free-Estimation-For-Blinds.jpg" alt="Find Your Style - Window Blinds Selection"
-                width="400" height="300">
+              <img src="img/services/Free-Estimation-For-Blinds.jpg" alt="Contact Us" width="400" height="300">
             </div>
             <div class="service-content">
-              <h3><i class="fas fa-calendar-check me-2"></i>Book a free appointment</h3>
-              <p>No pressure, no cost. Let us get started with a quick and friendly visit. We'll come to your space,
-                learn what you're looking for, and guide you through styles, colors, and measurements.</p>
-              <a href="contact.html" class="service-link"><i class="fas fa-arrow-right me-1"></i>Book Now</a>
+              <h3><i class="fas fa-comments me-2"></i>Contact Us</h3>
+              <p>Get in touch with us and share your window measurements and requirements. We'll provide an initial quote tailored to your needs. No worries! If you don't have measurements, we can do it for you with free estimation!</p>
+              <a href="contact.html" class="service-link"><i class="fas fa-arrow-right me-1"></i>Contact Us</a>
             </div>
           </article>
 
           <article class="service-card">
             <div class="service-number">2</div>
             <div class="service-image">
-              <img src="img/services/Get-Quote-for-Blinds.jpg" alt="Request A Sample - Fabric and Material Samples"
-                width="400" height="300">
+              <img src="img/services/Get-Quote-for-Blinds.jpg" alt="Schedule a Free Estimation" width="400" height="300">
             </div>
             <div class="service-content">
-              <h3><i class="fas fa-calculator me-2"></i>Receive your estimation</h3>
-              <p>Once we understand your needs, we'll send you a clear, no-obligation estimate within the same hour.
-                Simple, fast, and transparent. Just the way it should be.</p>
-              <a href="contact.html" class="service-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
+              <h3><i class="fas fa-calendar-check me-2"></i>Schedule a Free Estimation</h3>
+              <p>Book a complimentary in-home consultation. Explore our premium fabric catalogs and samples, discuss your preferences, and discover customized solutions for your space.</p>
+              <a href="contact.html" class="service-link"><i class="fas fa-arrow-right me-1"></i>Book Estimation</a>
             </div>
           </article>
 
           <article class="service-card">
             <div class="service-number">3</div>
             <div class="service-image">
-              <img src="img/services/Affordable-Blinds.jpg" alt="Professional Installation Service" width="400"
-                height="300">
+              <img src="img/services/Affordable-Blinds.jpg" alt="Professional Installation" width="400" height="300">
             </div>
             <div class="service-content">
-              <h3><i class="fas fa-magic me-2"></i>Three, two, Beautiful.</h3>
-              <p>With your go-ahead, we'll custom-make your blinds, and install them with the utmost care. From start to
-                finish, it's a seamless process designed to leave you smiling and your space beautiful.</p>
-              <a href="contact.html" class="service-link"><i class="fas fa-arrow-right me-1"></i>Start Process</a>
+              <h3><i class="fas fa-tools me-2"></i>Schedule Your Installation</h3>
+              <p>Once your order is ready, we'll contact you to arrange an installation date that works best for your schedule.</p>
+              <a href="contact.html" class="service-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
             </div>
           </article>
         </div>
@@ -235,150 +276,71 @@
     <section class="products-section" id="products">
       <div class="container">
         <div class="section-header">
-          <h2>Our Products</h2>
-          <p>Crafted with care. Chosen with love.</p>
+          <span class="eyebrow">Our Collections</span>
+          <h2>Crafted with care. Chosen with love.</h2>
           <p>It's not just marketing talk - it's our promise. Book your free estimation and see it first-hand.</p>
         </div>
 
-        <div class="products-grid">
-          <div class="product-card">
-            <div class="product-image">
-              <a href="img/products/ZEBRA2.jpeg" class="glightbox" data-gallery="products"
-                data-glightbox="title: Zebra Blinds; description: Perfect blend of privacy and light control with alternating sheer and opaque stripes.">
-                <img src="img/products/ZEBRA2.jpeg" alt="Zebra Blinds" width="400" height="300">
-              </a>
+        <div class="collections-grid">
+          <a href="products.html#blinds" class="collection-card">
+            <div class="collection-image">
+              <img src="img/products/ZEBRA2.jpeg" alt="Zebra blinds" width="400" height="300">
             </div>
-            <div class="product-content">
-              <h3><i class="fas fa-window-maximize me-2"></i>Zebra Blinds</h3>
-              <p class="product-badge">Most Loved</p>
-              <p>Perfect blend of privacy and light control with alternating sheer and opaque stripes.</p>
-              <a href="contact.html" class="product-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
+            <div class="collection-body">
+              <h3>Blinds</h3>
+              <ul>
+                <li>Zebra</li>
+                <li>Roller</li>
+                <li>Screen Roller</li>
+                <li>Roman Blinds</li>
+                <li>Motorized Blinds</li>
+              </ul>
+              <span class="collection-link">Explore <i class="fas fa-arrow-right ms-1"></i></span>
             </div>
-          </div>
+          </a>
 
-          <div class="product-card">
-            <div class="product-image">
-              <a href="img/products/Roller Shades 133.jpg" class="glightbox" data-gallery="products"
-                data-glightbox="title: Roller Shades; description: Sleek and versatile, roller shades offer smooth light control and a clean, minimal look for any room.">
-                <img src="img/products/Roller Shades 133.jpg" alt="Roller Shades" width="400" height="300">
-              </a>
+          <a href="products.html#curtains" class="collection-card">
+            <div class="collection-image">
+              <img src="img/products/Drapery 2.jpg" alt="Drapery curtains" width="400" height="300">
             </div>
-            <div class="product-content">
-              <h3><i class="fas fa-scroll me-2"></i>Roller Shades</h3>
-              <p class="product-badge">An Everyday Essential</p>
-              <p>Sleek and versatile, roller shades offer smooth light control and a clean, minimal look for any room.
-              </p>
-              <a href="contact.html" class="product-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
+            <div class="collection-body">
+              <h3>Curtains</h3>
+              <ul>
+                <li>Sheer</li>
+                <li>Drapery</li>
+                <li>Decorative Drapery</li>
+                <li>Motorized Curtains</li>
+              </ul>
+              <span class="collection-link">Explore <i class="fas fa-arrow-right ms-1"></i></span>
             </div>
-          </div>
+          </a>
 
-          <div class="product-card">
-            <div class="product-image">
-              <a href="img/products/grey-screen-blind.jpg" class="glightbox" data-gallery="products"
-                data-glightbox="title: Blackout Shades; description: Complete light blocking solution for perfect sleep and privacy in any room.">
-                <img src="img/products/grey-screen-blind.jpg" alt="Blackout Shades" width="400" height="300">
-              </a>
+          <a href="products.html#motorization" class="collection-card">
+            <div class="collection-image">
+              <div class="media-placeholder"><i class="fas fa-sliders-h"></i><span>Motorization</span></div>
             </div>
-            <div class="product-content">
-              <h3><i class="fas fa-moon me-2"></i>Blackout Shades</h3>
-              <p class="product-badge">Total Darkness</p>
-              <p>Complete light blocking solution for perfect sleep and privacy in any room.</p>
-              <a href="contact.html" class="product-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
+            <div class="collection-body">
+              <h3>Motorization</h3>
+              <ul>
+                <li>Motorized Products</li>
+              </ul>
+              <span class="collection-link">Explore <i class="fas fa-arrow-right ms-1"></i></span>
             </div>
-          </div>
+          </a>
 
-          <div class="product-card">
-            <div class="product-image">
-              <a href="img/products/vertical-tulle.webp" class="glightbox" data-gallery="products"
-                data-glightbox="title: Vertical Tulle; description: Soft, flowing vertical panels that add elegance while filtering natural light beautifully.">
-                <img src="img/products/vertical-tulle.webp" alt="Vertical Tulle" width="400" height="300">
-              </a>
+          <a href="products.html#home-accents" class="collection-card">
+            <div class="collection-image">
+              <div class="media-placeholder"><i class="fas fa-gem"></i><span>Home Accents</span></div>
             </div>
-            <div class="product-content">
-              <h3><i class="fas fa-window-maximize me-2"></i>Vertical Tulle</h3>
-              <p class="product-badge">Elegant & Airy</p>
-              <p>Soft, flowing vertical panels that add elegance while filtering natural light beautifully.</p>
-              <a href="contact.html" class="product-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
+            <div class="collection-body">
+              <h3>Home Accents</h3>
+              <ul>
+                <li>Natural Stone Art</li>
+                <li>Custom Cushions</li>
+              </ul>
+              <span class="collection-link">Explore <i class="fas fa-arrow-right ms-1"></i></span>
             </div>
-          </div>
-          <div class="product-card">
-            <div class="product-image">
-              <a href="img/products/Tulle - Sheer Curtains 4.jpg" class="glightbox" data-gallery="products"
-                data-glightbox="title: Sheer Tulle; description: Delicate fabric vanes suspended between sheer panels that offer a perfect balance of daylight and privacy.">
-                <img src="img/products/Tulle - Sheer Curtains 4.jpg" alt="Sheer Tulle" width="400" height="300">
-              </a>
-            </div>
-            <div class="product-content">
-              <h3><i class="fas fa-feather me-2"></i>Sheer Tulle</h3>
-              <p class="product-badge">Daylight Harmony</p>
-              <p>Delicate fabric vanes suspended between sheer panels that offer a perfect balance of daylight and
-                privacy.</p>
-              <a href="contact.html" class="product-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
-            </div>
-          </div>
-
-          <div class="product-card">
-            <div class="product-image">
-              <a href="img/products/Silhouette Shades 1.jpg" class="glightbox" data-gallery="products"
-                data-glightbox="title: Silhouette Shades; description: Gently diffuses sunlight while preserving outside views, combining the beauty of sheers with the privacy of blinds.">
-                <img src="img/products/Silhouette Shades 1.jpg" alt="Silhouette Shades" width="400" height="300">
-              </a>
-            </div>
-            <div class="product-content">
-              <h3><i class="fas fa-eye me-2"></i>Silhouette Shades</h3>
-              <p class="product-badge">Sheer Sophistication</p>
-              <p>Gently diffuses sunlight while preserving outside views, combining the beauty of sheers with the
-                privacy of blinds.</p>
-              <a href="contact.html" class="product-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
-            </div>
-          </div>
-
-          <div class="product-card">
-            <div class="product-image">
-              <a href="img/products/Drapery 2.jpg" class="glightbox" data-gallery="products"
-                data-glightbox="title: Drapery; description: Custom drapes in premium fabrics that elevate any room with rich textures, colors, and effortless style.">
-                <img src="img/products/Drapery 2.jpg" alt="Drapery" width="400" height="300">
-              </a>
-            </div>
-            <div class="product-content">
-              <h3><i class="fas fa-paint-brush me-2"></i>Drapery</h3>
-              <p class="product-badge">Timeless Elevation</p>
-              <p>Custom drapes in premium fabrics that elevate any room with rich textures, colors, and effortless
-                style.</p>
-              <a href="contact.html" class="product-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
-            </div>
-          </div>
-          <div class="product-card">
-            <div class="product-image">
-              <a href="img/products/Plisel 1.jpg" class="glightbox" data-gallery="products"
-                data-glightbox="title: Cellular Shades (Plise); description: Accordion-style shades that fold neatly and adjust from top or bottom, giving you versatile control of light, privacy, and style.">
-                <img src="img/products/Plisel 1.jpg" alt="Cellular Shades (Plise)" width="400" height="300">
-              </a>
-            </div>
-            <div class="product-content">
-              <h3><i class="fas fa-th me-2"></i>Cellular Shades (Plise)</h3>
-              <p class="product-badge">Functionality and Simplicity</p>
-              <p>Accordion-style shades that fold neatly and adjust from top or bottom, giving you versatile control of
-                light, privacy, and style.</p>
-              <a href="contact.html" class="product-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
-            </div>
-          </div>
-
-          <div class="product-card">
-            <div class="product-image">
-              <a href="img/products/Commercial Blinds 1.png" class="glightbox" data-gallery="products"
-                data-glightbox="title: Commercial Blinds; description: Professional-grade blinds that double as a canvas — print your logo, brand name, or any graphic while maintaining sleek decorative functionality.">
-                <img src="img/products/Commercial Blinds 1.png" alt="Commercial Blinds" width="400" height="300">
-              </a>
-            </div>
-            <div class="product-content">
-              <h3><i class="fas fa-building me-2"></i>Commercial Blinds</h3>
-              <p class="product-badge">For Every Professional Setting</p>
-              <p>Professional-grade blinds that double as a canvas — print your logo, brand name, or any graphic while
-                maintaining sleek decorative functionality.</p>
-              <a href="contact.html" class="product-link"><i class="fas fa-arrow-right me-1"></i>Get Quote</a>
-            </div>
-          </div>
+          </a>
         </div>
       </div>
     </section>
@@ -410,56 +372,6 @@
             </div>
           </div>
 
-          <h3 class="team-title"><i class="fas fa-users"></i> Meet the Team</h3>
-
-          <div class="team-grid">
-            <div class="team-member">
-              <div class="member-image">
-                <img src="img/team-members/hakan-sutluoglu.jpeg" alt="Hakan Sutluoglu" width="300" height="300">
-              </div>
-              <div class="member-info">
-                <h4>Hakan Sutluoglu</h4>
-                <h5>Chief Everything Officer</h5>
-                <p class="member-tagline">In charge of installation, snacks, and overly optimistic promises.</p>
-                <p>Hakan is the guy with the tape measure, drill, and a pocket full of granola bars. From measurements
-                  to mounting, he handles it all — usually with a smile and sometimes with timelines that are… let's say
-                  "ambitious." If something's getting done today, he's probably doing it right now.</p>
-              </div>
-            </div>
-
-            <div class="team-member">
-              <div class="member-image">
-                <img src="img/team-members/matt-kuzhan.jpeg" alt="Matt Kuzhan" width="300" height="300">
-              </div>
-              <div class="member-info">
-                <h4>Matt Kuzhan</h4>
-                <h5>Chief Everything-Else Officer</h5>
-                <p class="member-tagline">In charge of excuses — from bad weather and broken logistics to the intern.
-                </p>
-                <p>Matt is the calm behind the chaos. When orders get delayed, suppliers go silent, or the weather has
-                  other plans — he's the one crafting polite, blame-free explanations. He also handles the digital side
-                  of operations, customer communication, and all the stuff you didn't know you needed until it went
-                  wrong.</p>
-              </div>
-            </div>
-
-            <div class="team-member special">
-              <div class="member-image">
-                <img src="img/team-members/masal2.jpg" alt="Masal Sutluoglu" width="300" height="300">
-              </div>
-              <div class="member-info">
-                <h4>Masal Sutluoglu, age 6.</h4>
-                <h5>Junior Chaos Consultant</h5>
-                <p class="member-tagline">In charge of glitter spills, color opinions, and spontaneous snack
-                  inspections.</p>
-                <p>Masal is the youngest (and arguably the most expressive) member of the team. She brings bold creative
-                  direction, such as insisting all blinds should come in pink — or at least sparkle. When not performing
-                  surprise quality checks on cookies, she provides strong opinions on what "looks fun" and what "needs
-                  more unicorns." She sometimes accompanies us on visits and likes to supervise us :)</p>
-              </div>
-            </div>
-          </div>
-
           <div class="who-stats">
             <div class="stat-card">
               <span class="stat-number">5</span>
@@ -470,12 +382,12 @@
               <span class="stat-label">Happy Windows</span>
             </div>
             <div class="stat-card">
-              <span class="stat-number">∞</span>
-              <span class="stat-label">Granola Bars</span>
+              <span class="stat-number">20</span>
+              <span class="stat-label">Years of Warranty</span>
             </div>
             <div class="stat-card">
-              <span class="stat-number">1</span>
-              <span class="stat-label">Unicorn Expert</span>
+              <span class="stat-number">2</span>
+              <span class="stat-label">Weeks to Install</span>
             </div>
           </div>
 
@@ -664,7 +576,7 @@
           <div class="faq-item">
             <h3>How long does this whole thing take? <i class="fas fa-chevron-down faq-icon"></i></h3>
             <p>Custom blinds take 2-3 weeks to make (they're worth the wait, promise). Installation? Usually done in
-              under 3 hours — unless Masal is supervising, then add 30 minutes for unicorn discussions.</p>
+              under 3 hours.</p>
           </div>
           <div class="faq-item">
             <h3>Do you really do everything yourselves? <i class="fas fa-chevron-down faq-icon"></i></h3>
@@ -675,11 +587,6 @@
             <h3>What if something breaks? <i class="fas fa-chevron-down faq-icon"></i></h3>
             <p>We've got you covered with a 3-year warranty on everything. If something goes wonky, we'll fix it. No
               drama, no hassle, just solutions.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Can I really get pink sparkly blinds? <i class="fas fa-chevron-down faq-icon"></i></h3>
-            <p>While Masal would approve, we typically recommend more... timeless options. But hey, it's your space!
-              We'll help you find something that makes both you and your inner 6-year-old happy.</p>
           </div>
         </div>
       </div>
@@ -751,7 +658,10 @@
     <div class="container">
       <div class="footer-content index-footer">
         <div class="footer-logo">
-          <img src="img/logos/image002.png" alt="Shadewell">
+          <a href="/" class="brand-wordmark light" aria-label="Solenne Home">
+            <span class="brand-name">SOLENNE</span>
+            <span class="brand-sub">HOME</span>
+          </a>
         </div>
         <div class="footer-info-row">
           <div class="footer-contact">
@@ -779,7 +689,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2025 Ozge Kuzhan. All rights and windows reserved.</p>
+        <p>&copy; 2025 Solenne Home. All rights reserved.</p>
       </div>
     </div>
   </footer>
