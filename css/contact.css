@@ -23,6 +23,15 @@
     margin-bottom: 1rem;
 }
 
+.contact-header .contact-lead {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-style: italic;
+    color: var(--primary-dark);
+    opacity: 1;
+    margin-bottom: 0.25rem;
+}
+
 .contact-header p {
     font-size: 0.95rem;
     color: var(--anthracite);

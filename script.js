@@ -7,7 +7,17 @@ document.addEventListener('DOMContentLoaded', function() {
     initScrollToTop();
     initMobileMenu();
     initProductCatalog();
+    initQuotePrefill();
 });
+
+// Pre-fill the contact form message when arriving from a "Get Your ... Quote" button
+function initQuotePrefill() {
+    const message = document.getElementById('message');
+    if (!message) return;
+    const product = new URLSearchParams(window.location.search).get('product');
+    if (!product || message.value) return;
+    message.value = `I'd like a quote for ${product.slice(0, 40)}.`;
+}
 
 function initSmoothScrolling() {
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
