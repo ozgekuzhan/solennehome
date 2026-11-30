@@ -51,7 +51,7 @@
     border-radius: 14px;
     padding: 2rem;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-    border: 1px solid rgba(166, 130, 90, 0.1);
+    border: 1px solid rgba(192, 154, 74, 0.1);
 }
 
 .contact-form {
@@ -95,9 +95,9 @@
 }
 
 .contact-phone:hover {
-    background: #8a6a45;
+    background: #9c7a2e;
     transform: translateY(-2px);
-    box-shadow: 0 4px 15px rgba(166, 130, 90, 0.3);
+    box-shadow: 0 4px 15px rgba(192, 154, 74, 0.3);
 }
 
 .contact-info {
@@ -111,7 +111,7 @@
     border-radius: 12px;
     text-align: center;
     box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-    border: 1px solid rgba(166, 130, 90, 0.1);
+    border: 1px solid rgba(192, 154, 74, 0.1);
     transition: all 0.3s ease;
     display: flex;
     flex-direction: column;
