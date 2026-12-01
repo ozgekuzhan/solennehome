@@ -10,13 +10,14 @@ document.addEventListener('DOMContentLoaded', function() {
     initQuotePrefill();
 });
 
-// Pre-fill the contact form message when arriving from a "Get Your ... Quote" button
+// Pre-select the product when arriving from a product card's estimate button
 function initQuotePrefill() {
-    const message = document.getElementById('message');
-    if (!message) return;
+    const select = document.getElementById('product');
+    if (!select) return;
     const product = new URLSearchParams(window.location.search).get('product');
-    if (!product || message.value) return;
-    message.value = `I'd like a quote for ${product.slice(0, 40)}.`;
+    if (!product) return;
+    const match = Array.from(select.options).find(o => o.value.toLowerCase() === product.toLowerCase());
+    if (match) select.value = match.value;
 }
 
 function initSmoothScrolling() {
