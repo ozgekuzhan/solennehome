@@ -272,6 +272,7 @@ const PRODUCT_CATALOG = [
                 name: 'Zebra',
                 badge: 'Most Loved',
                 image: 'img/products/ZEBRA2.jpeg',
+                options: ['Light Filtering', 'Blackout'],
                 description: 'Alternating sheer and opaque bands glide past each other, so you can move from soft, filtered daylight to full privacy with a single pull.'
             },
             {
@@ -279,6 +280,7 @@ const PRODUCT_CATALOG = [
                 name: 'Roller',
                 badge: 'An Everyday Essential',
                 image: 'img/products/Roller Shades 133.jpg',
+                options: ['Light Filtering', 'Blackout'],
                 description: 'Sleek and versatile, roller blinds offer smooth light control and a clean, minimal look in light-filtering or blackout fabrics.'
             },
             {
@@ -286,6 +288,9 @@ const PRODUCT_CATALOG = [
                 name: 'Screen Roller',
                 badge: 'View Preserving',
                 image: 'img/products/grey-screen-blind.jpg',
+                optionsLabel: 'Openness Factor',
+                options: ['1%', '3%', '5%'],
+                guide: 'screenOpenness',
                 description: 'Woven screen fabrics cut glare and UV while keeping your view of the outdoors, ideal for sun-filled living rooms and offices.'
             },
             {
@@ -293,6 +298,7 @@ const PRODUCT_CATALOG = [
                 name: 'Roman Blinds',
                 badge: 'Tailored Classic',
                 image: null,
+                options: ['Light Filtering', 'Blackout'],
                 description: 'Soft fabric folds that stack neatly as they rise, bringing the warmth of drapery with the tidy profile of a blind.'
             },
             {
@@ -382,9 +388,33 @@ const PRODUCT_CATALOG = [
 const PRODUCT_HIGHLIGHTS = [
     ['fa-ruler-combined', 'Custom made to your exact measurements'],
     ['fa-home', '100% free in-home estimation'],
-    ['fa-tools', 'Professional installation included'],
-    ['fa-shield-alt', 'Up to 20 years warranty']
+    ['fa-tools', 'Professional installation included']
 ];
+
+const PRODUCT_GUIDES = {
+    screenOpenness: `
+        <section class="product-guide">
+            <h3>Which One Should You Choose?</h3>
+            <ul>
+                <li><strong>1% Openness:</strong> Maximum sun control, reduced glare, and greater daytime privacy. Ideal for bedrooms and windows with strong direct sunlight.</li>
+                <li><strong>3% Openness:</strong> A balanced combination of natural light, outside visibility, and sun protection. Ideal for living rooms and everyday use.</li>
+                <li><strong>5% Openness:</strong> Allows more natural light and provides better visibility to the outside. Ideal for kitchens and windows overlooking gardens or backyards.</li>
+            </ul>
+            <h3>Important Notes</h3>
+            <ul>
+                <li>A 1% openness factor does not mean that only 1% of sunlight passes through the fabric. It refers to the physical open area of the weave.</li>
+                <li>Actual light transmission and UV protection also depend on fabric colour and construction.</li>
+                <li>Solar screen fabrics provide daytime privacy, but they do not provide nighttime privacy when indoor lights are on.</li>
+            </ul>
+        </section>
+    `
+};
+
+function productOptions(item) {
+    if (!item.options) return '';
+    const label = item.optionsLabel ? `<span class="product-options-label">${item.optionsLabel}:</span> ` : '';
+    return `<p class="product-options">${label}${item.options.join('<span class="sep">|</span>')}</p>`;
+}
 
 function productMedia(item, icon) {
     if (item.image) {
@@ -427,14 +457,16 @@ function initProductCatalog() {
                     <div class="product-detail-info">
                         <span class="eyebrow">${category.name}</span>
                         <h2>${product.name}</h2>
+                        ${productOptions(product)}
                         <p class="product-badge">${product.badge}</p>
                         <p>${product.description}</p>
                         <ul class="product-highlights">
                             ${PRODUCT_HIGHLIGHTS.map(([icon, text]) => `<li><i class="fas ${icon}"></i>${text}</li>`).join('')}
                         </ul>
-                        <a href="contact.html" class="btn-primary"><i class="fas fa-home me-2"></i>Get a Free Quote</a>
+                        <a href="contact.html?product=${encodeURIComponent(category.name)}#quoteForm" class="btn-primary"><i class="fas fa-home me-2"></i>Get a Quote</a>
                     </div>
                 </article>
+                ${product.guide ? PRODUCT_GUIDES[product.guide] : ''}
             `;
         } else {
             content.innerHTML = `
@@ -446,6 +478,7 @@ function initProductCatalog() {
                             </div>
                             <div class="product-content">
                                 <h3>${item.name}</h3>
+                                ${productOptions(item)}
                                 <p class="product-badge">${item.badge}</p>
                                 <p>${item.description}</p>
                                 <a href="products.html#${item.slug}" class="product-link"><i class="fas fa-arrow-right me-1"></i>View Details</a>

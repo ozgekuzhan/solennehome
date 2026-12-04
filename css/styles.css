@@ -2507,3 +2507,99 @@ body .collection-quote {
     background-size: 12px !important;
     padding-right: 36px !important;
 }
+
+/* Gallery groups */
+.gallery-group + .gallery-group {
+    margin-top: 3rem;
+}
+
+.gallery-group h2 {
+    font-size: 1.9rem;
+    color: var(--ink);
+    margin-bottom: 1.1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid rgba(207, 163, 53, 0.3);
+}
+
+.gallery-empty {
+    grid-column: 1 / -1;
+    color: var(--text-muted);
+    font-style: italic;
+    margin: 0;
+}
+
+.gallery-empty a {
+    color: var(--primary-dark);
+}
+
+/* Product options (Light Filtering | Blackout, Openness Factor) */
+.product-options {
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    margin: -0.2rem 0 0.55rem;
+}
+
+.product-options .sep {
+    color: var(--primary);
+    margin: 0 0.45rem;
+}
+
+.product-options-label {
+    color: var(--anthracite);
+    font-weight: 600;
+}
+
+/* Product guide (Screen Roller openness) */
+.product-guide {
+    margin-top: 2rem;
+    padding: 1.6rem 1.8rem;
+    background: white;
+    border: 1px solid rgba(207, 163, 53, 0.25);
+    border-radius: 14px;
+}
+
+.product-guide h3 {
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    font-weight: 500;
+    margin: 0 0 0.7rem;
+}
+
+.product-guide h3 + ul + h3 {
+    margin-top: 1.4rem;
+}
+
+.product-guide ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.product-guide li {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+}
+
+.product-guide li::marker {
+    color: var(--primary);
+}
+
+/* Hero readability over the video */
+body .hero-content-wrapper {
+    background: linear-gradient(135deg, rgba(22, 18, 14, 0.42) 0%, rgba(22, 18, 14, 0.28) 100%);
+    border-color: rgba(255, 255, 255, 0.18);
+}
+
+body .hero-title .line-1 {
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+
+body .hero-title .line-2 {
+    background: linear-gradient(135deg, #f8e7b4, #e2bb52);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45));
+}
