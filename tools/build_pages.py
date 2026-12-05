@@ -15,6 +15,8 @@ import json
 import re
 from pathlib import Path
 
+from make_thumbs import srcset_attrs
+
 ROOT = Path(__file__).resolve().parent.parent
 PARTIALS = Path(__file__).resolve().parent / 'partials'
 DOMAIN = 'https://solennehome.ca'
@@ -334,7 +336,8 @@ def breadcrumb_html(items):
 def media(p, icon, lazy=False):
     if p['image']:
         load = ' loading="lazy"' if lazy else ''
-        return f'<img src="{e(p["image"])}" alt="{e(p["name"])} by Solenne Home"{load} width="400" height="300">'
+        sizes = '(max-width: 600px) 92vw, 440px'
+        return f'<img {srcset_attrs(e(p["image"]), sizes)} alt="{e(p["name"])} by Solenne Home"{load} width="400" height="300">'
     return f'<div class="media-placeholder"><i class="fas {icon}"></i><span>{e(p["name"])}</span></div>'
 
 

@@ -19,7 +19,8 @@ html {
     --sand: #ece4d8;
     --primary-color: var(--primary);
     --soft-gray: var(--sand);
-    --text-muted: #7a7671;
+    --text-muted: #66625d;
+    --gold-text: #8a6514;
     --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
 }
 
@@ -393,14 +394,14 @@ nav {
     display: block;
     transform: translateY(100px);
     opacity: 0;
-    animation: slideUpFade 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.3s both;
+    animation: slideUpFade 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0s both;
 }
 
 .hero-title .line-2 {
     display: block;
     transform: translateY(100px);
     opacity: 0;
-    animation: slideUpFade 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.8s both;
+    animation: slideUpFade 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.15s both;
     background: linear-gradient(135deg, #f6e6b8, #ecd08a);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -414,7 +415,7 @@ nav {
     font-weight: 400;
     color: white;
     transform: translateY(50px);
-    animation: slideUpFade 1s cubic-bezier(0.4, 0, 0.2, 1) 1.5s both;
+    animation: slideUpFade 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.35s both;
     line-height: 1.6;
     letter-spacing: 0.01em;
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
@@ -423,7 +424,7 @@ nav {
 .hero-content .btn-primary {
     transform: translateY(50px);
     opacity: 0;
-    animation: slideUpFade 1s cubic-bezier(0.4, 0, 0.2, 1) 2.2s both;
+    animation: slideUpFade 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.55s both;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
@@ -1289,6 +1290,7 @@ nav {
     margin-bottom: 2rem;
 }
 
+.form-header h2,
 .form-header h3 {
     font-size: 1.5rem;
     margin-bottom: 0.5rem;
@@ -1423,7 +1425,8 @@ footer {
 }
 
 .footer-info h4,
-.footer-contact h4 {
+.footer-contact h4,
+footer .footer-heading {
     color: var(--primary);
     margin-bottom: 1rem;
     font-size: 0.95rem;
@@ -1619,7 +1622,7 @@ footer {
         display: block;
         transform: translateY(50px);
         opacity: 0;
-        animation: slideUpFade 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.3s both;
+        animation: slideUpFade 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0s both;
     }
 
     .hero-title .line-2 {
@@ -1628,7 +1631,7 @@ footer {
         display: block;
         transform: translateY(50px);
         opacity: 0;
-        animation: slideUpFade 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.8s both;
+        animation: slideUpFade 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.15s both;
         background: linear-gradient(135deg, #cfa335, #ecd08a);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
@@ -1653,7 +1656,8 @@ footer {
         margin-top: 20px;
     }
 
-    .contact-form-section-index .form-header h3 {
+    .contact-form-section-index .form-header h2,
+.form-header h3 {
         font-size: 1.8rem;
         text-align: center;
         margin-bottom: 0.5rem;
@@ -1716,7 +1720,8 @@ footer {
     margin: 0 auto;
 }
 
-.contact-form-section-index .form-header h3 {
+.contact-form-section-index .form-header h2,
+.form-header h3 {
     font-size: 2.1rem;
     text-align: center;
     margin-bottom: 0.5rem;
@@ -2465,7 +2470,7 @@ body .hero-content .btn-primary,
 body .hero-content .btn-primary:hover {
     background: linear-gradient(#16191b, #16191b) padding-box, var(--btn-glow) border-box;
     color: var(--primary-light);
-    animation: slideUpFade 1s cubic-bezier(0.4, 0, 0.2, 1) 2.2s both, btn-glow-spin 4s linear infinite;
+    animation: slideUpFade 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.55s both, btn-glow-spin 4s linear infinite;
 }
 
 @keyframes btn-glow-spin {
@@ -2800,4 +2805,32 @@ nav.breadcrumb-trail {
 
 .product-image .media-placeholder span {
     text-decoration: none;
+}
+
+/* ===== Accessibility: readable gold for small text on light backgrounds ===== */
+footer .footer-heading {
+    font-family: inherit;
+    font-weight: 500;
+    letter-spacing: normal;
+    line-height: 1.2;
+}
+
+.form-header h2 {
+    letter-spacing: normal;
+}
+
+header .brand-sub,
+.nav-links a:hover,
+.nav-links a.active,
+.eyebrow,
+.collection-link,
+.service-link,
+.product-link,
+.sidebar-group a.active,
+.gallery-empty a {
+    color: var(--gold-text);
+}
+
+.product-badge {
+    background: var(--gold-text);
 }
