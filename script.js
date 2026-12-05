@@ -306,3 +306,11 @@ function initProductCatalog() {
     const target = LEGACY_PRODUCT_PAGES[window.location.hash.slice(1)];
     if (target) window.location.replace(target);
 }
+
+// Photo protection: block right-click "Save image" and dragging on photos
+(function () {
+    const isPhoto = (el) => el instanceof Element &&
+        !!el.closest('img, picture, .gallery-item, .gslide-media, .collection-media, .product-media');
+    document.addEventListener('contextmenu', (e) => { if (isPhoto(e.target)) e.preventDefault(); });
+    document.addEventListener('dragstart', (e) => { if (isPhoto(e.target)) e.preventDefault(); });
+})();

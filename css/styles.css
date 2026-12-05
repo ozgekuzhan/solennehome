@@ -2834,3 +2834,13 @@ header .brand-sub,
 .product-badge {
     background: var(--gold-text);
 }
+
+/* ===== Photo protection: no drag-to-desktop or long-press "Save image" ===== */
+img,
+.gallery-item,
+.gslide-image img {
+    -webkit-user-drag: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
