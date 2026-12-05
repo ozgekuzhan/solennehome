@@ -10,14 +10,31 @@ document.addEventListener('DOMContentLoaded', function() {
     initQuotePrefill();
 });
 
-// Pre-select the product when arriving from a product card's estimate button
+// Pre-select the product when arriving from a product card or product page
+const QUOTE_PRODUCT_MAP = {
+    'zebra': 'Zebra Blinds',
+    'roller': 'Roller Blinds',
+    'screen-roller': 'Solar Screen Blinds',
+    'roman-blinds': 'Roman Shades',
+    'motorized-blinds': 'Motorized Window Coverings',
+    'motorized-curtains': 'Motorized Window Coverings',
+    'motorized-products': 'Motorized Window Coverings',
+    'motorization': 'Motorized Window Coverings',
+    'curtains': 'Curtains',
+    'sheer': 'Curtains',
+    'drapery': 'Curtains',
+    'decorative-drapery': 'Curtains',
+    'home-accents': 'Other',
+    'natural-stone-art': 'Other',
+    'custom-cushions': 'Other'
+};
+
 function initQuotePrefill() {
     const select = document.getElementById('product');
     if (!select) return;
-    const product = new URLSearchParams(window.location.search).get('product');
-    if (!product) return;
-    const match = Array.from(select.options).find(o => o.value.toLowerCase() === product.toLowerCase());
-    if (match) select.value = match.value;
+    const param = (new URLSearchParams(window.location.search).get('product') || '').toLowerCase().replace(/[\s+]+/g, '-');
+    const value = QUOTE_PRODUCT_MAP[param];
+    if (value) select.value = value;
 }
 
 function initSmoothScrolling() {
@@ -463,7 +480,7 @@ function initProductCatalog() {
                         <ul class="product-highlights">
                             ${PRODUCT_HIGHLIGHTS.map(([icon, text]) => `<li><i class="fas ${icon}"></i>${text}</li>`).join('')}
                         </ul>
-                        <a href="contact.html?product=${encodeURIComponent(category.name)}#quoteForm" class="btn-primary"><i class="fas fa-home me-2"></i>Get a Quote</a>
+                        <a href="contact.html?product=${product.slug}#quoteForm" class="btn-primary"><i class="fas fa-home me-2"></i>Get a Quote</a>
                     </div>
                 </article>
                 ${product.guide ? PRODUCT_GUIDES[product.guide] : ''}
