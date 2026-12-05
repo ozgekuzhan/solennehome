@@ -2673,3 +2673,8 @@ body .hero-title .line-2 {
 .form-group .radio-option input[type="radio"]:focus {
     transform: none;
 }
+
+body .hero-title .line-2 {
+    font-style: italic;
+    padding-right: 0.08em;
+}
