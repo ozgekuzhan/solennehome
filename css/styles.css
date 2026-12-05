@@ -2659,3 +2659,145 @@ body .hero-title .line-2 {
     font-style: italic;
     padding-right: 0.08em;
 }
+
+/* Product pages */
+.breadcrumb-trail {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 0.9rem;
+}
+
+.breadcrumb-trail a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.breadcrumb-trail a:hover {
+    color: var(--primary-dark);
+}
+
+.breadcrumb-trail .sep {
+    margin: 0 0.5rem;
+    color: var(--primary);
+}
+
+.product-content h2,
+.product-content h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.product-content h2 a,
+.product-content h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.product-content h2 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.product-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.product-body h2,
+.related-products h2,
+.catalog-category h2 {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin: 0 0 0.75rem;
+}
+
+.product-body-text p {
+    font-size: 0.92rem;
+    line-height: 1.75;
+    margin-bottom: 0.9rem;
+}
+
+.product-ideal {
+    background: white;
+    border: 1px solid rgba(207, 163, 53, 0.25);
+    border-radius: 14px;
+    padding: 1.2rem 1.4rem;
+    align-self: start;
+}
+
+.product-ideal h3 {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin: 0 0 0.6rem;
+}
+
+.product-ideal ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.product-ideal li {
+    font-size: 0.88rem;
+    margin-bottom: 0.4rem;
+}
+
+.product-ideal li::marker {
+    color: var(--primary);
+}
+
+.product-guide h2 {
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    font-weight: 500;
+    margin: 0 0 0.7rem;
+}
+
+.product-guide h2 + ul + h2 {
+    margin-top: 1.4rem;
+}
+
+.related-products {
+    margin-top: 2.5rem;
+}
+
+.catalog-category + .catalog-category {
+    margin-top: 2.5rem;
+}
+
+.catalog-category h2 a {
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.catalog-category-intro {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+    .product-body {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+nav.breadcrumb-trail {
+    display: block;
+    min-height: 0;
+    padding: 0;
+    gap: 0;
+    text-align: center;
+}
+
+.product-image a,
+.product-image a:hover {
+    text-decoration: none;
+}
+
+.product-image .media-placeholder span {
+    text-decoration: none;
+}
