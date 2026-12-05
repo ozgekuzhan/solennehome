@@ -314,3 +314,17 @@ function initProductCatalog() {
     document.addEventListener('contextmenu', (e) => { if (isPhoto(e.target)) e.preventDefault(); });
     document.addEventListener('dragstart', (e) => { if (isPhoto(e.target)) e.preventDefault(); });
 })();
+
+// Gallery videos: play silently while on screen, pause when scrolled away
+(function () {
+    const vids = document.querySelectorAll('.gallery-video video');
+    if (!vids.length) return;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+            if (e.isIntersecting) { e.target.play().catch(() => {}); } else { e.target.pause(); }
+        });
+    }, { threshold: 0.4 });
+    vids.forEach((v) => io.observe(v));
+})();
