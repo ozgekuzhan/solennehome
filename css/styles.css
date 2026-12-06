@@ -2936,3 +2936,18 @@ footer .footer-heading {
 .index-footer .footer-logo {
     align-self: center;
 }
+
+/* Hero title: both lines in the same Cormorant weight that is actually loaded
+   (500 exists in roman and italic), so the italic line is not faux-bolded and
+   only differs by italics and colour. */
+body .hero-title,
+body .hero-title .line-1,
+body .hero-title .line-2 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+body {
+    font-synthesis: none;
+}
