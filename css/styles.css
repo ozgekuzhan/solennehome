@@ -3093,3 +3093,17 @@ body .hero-title .line-2 .slant {
 .mosaic-grid-custom {
     grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+
+/* Hero text one step larger */
+body .hero-title { font-size: 2.3rem; }
+body .hero-subtitle { font-size: 1.1rem; }
+
+@media (min-width: 768px) {
+    body .hero-title { font-size: 2.8rem; }
+    body .hero-subtitle { font-size: 1.15rem; }
+}
+
+@media (max-width: 768px) {
+    body .hero-title { font-size: 2.05rem; }
+    body .hero-subtitle { font-size: 1rem; }
+}
