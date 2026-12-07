@@ -230,7 +230,7 @@ CATALOG = [
             },
             {
                 'slug': 'motorized-curtains', 'nav': 'Motorized Curtains', 'name': 'Motorized Curtains', 'badge': 'Silent Tracks',
-                'image': None, 'quote': 'Motorized Window Coverings', 'options': None,
+                'image': 'img/products/motorized-blinds.jpg', 'quote': 'Motorized Window Coverings', 'options': None,
                 'title': 'Motorized Curtains in Toronto | Quiet Smart Tracks | Solenne Home',
                 'meta': 'Motorized curtains in Toronto on quiet tracks. Open and close by remote, app or schedule. Custom made and professionally installed.',
                 'summary': 'Whisper-quiet motorized tracks that open and close your curtains on command or on schedule.',
