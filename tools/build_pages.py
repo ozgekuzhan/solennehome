@@ -271,7 +271,7 @@ CATALOG = [
         'products': [
             {
                 'slug': 'natural-stone-art', 'nav': 'Natural Stone Art', 'name': 'Natural Stone Art', 'badge': 'One of a Kind',
-                'image': 'img/products/stone/mosaic-golden-lips.jpg', 'quote': 'Other', 'options': None,
+                'image': 'img/products/stone/mosaic-cover.jpg', 'quote': 'Other', 'options': None,
                 'title': 'Natural Stone Art | Home Accents | Solenne Home Toronto',
                 'meta': 'Handcrafted natural stone art pieces, each with its own veining, texture and character. Home accents by Solenne Home, Toronto.',
                 'summary': 'Handcrafted natural stone mosaics, from iconic portraits to a personal piece made from your own photo.',
