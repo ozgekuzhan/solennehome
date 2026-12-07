@@ -47,6 +47,74 @@ SCREEN_GUIDE = '''
 
 LF_BO = {'label': None, 'values': ['Light Filtering', 'Blackout']}
 
+# Portrait mosaics for the Natural Stone Art page (handcrafted by HAAS Mosaic).
+# (slug, name, details); images: img/products/stone/mosaic-<slug>.jpg
+STONE_PORTRAITS = [
+    ('mona-lisa', 'Mona Lisa', '120 &times; 80 cm &middot; 100% natural stone'),
+    ('golden-lips', 'Golden Lips', '120 &times; 65 cm &middot; 100% natural stone'),
+    ('the-turtle-trainer', 'The Turtle Trainer', '100 &times; 70 cm &middot; 100% natural stone'),
+    ('afghan-girl', 'Afghan Girl', '70 &times; 50 cm &middot; 70% natural, 30% artificial stone'),
+    ('mustafa-kemal-ataturk', 'Mustafa Kemal Atat&uuml;rk', 'Natural stone &middot; size on request'),
+    ('girl-with-a-pearl-earring', 'Girl with a Pearl Earring', 'Natural stone &middot; size on request'),
+    ('symphony-of-stone', 'Symphony of Stone', 'Natural stone &middot; size on request'),
+    ('silent-gaze', 'Silent Gaze', 'Natural stone &middot; size on request'),
+    ('the-half-faced-muse', 'The Half-Faced Muse', 'Natural stone &middot; size on request'),
+    ('echo-of-her-soul', 'Echo of Her Soul', 'Natural stone &middot; size on request'),
+    ('golden-tears', 'Golden Tears', 'Natural stone &middot; size on request'),
+    ('family-portrait', 'Family Portrait', 'Your favourite family photo, made in stone'),
+    ('personalized-portrait', 'Personalized Portrait', 'Send us a photo and we recreate it in stone'),
+]
+
+STONE_SECTION = """
+<section class="mosaic-collection" id="portraits">
+  <span class="eyebrow">Collection</span>
+  <h2>Mosaic Portraits</h2>
+  <p class="mosaic-intro">Portrait mosaic is the most demanding branch of mosaic art. Each piece is set by hand,
+  stone by stone, by the master artisans of HAAS Mosaic in Antakya, home to some of the finest ancient
+  mosaics in the world.</p>
+  <ul class="mosaic-specs">
+    <li>5 mm stone on mesh backing</li>
+    <li>Delivered rolled, ready to install</li>
+    <li>45&ndash;60 days production time</li>
+  </ul>
+  <div class="mosaic-grid">
+%s
+  </div>
+  <h3 class="mosaic-subtitle">Made From Your Photo</h3>
+  <p class="mosaic-intro">Turn a family photo, a loved one or a favourite place into a stone portrait,
+  a gift for anniversaries, birthdays, Mother&rsquo;s and Father&rsquo;s Day.</p>
+  <div class="mosaic-grid mosaic-grid-custom">
+%s
+  </div>
+  <p class="mosaic-cta">Have a photo you love?
+  <a href="contact.html?product=natural-stone-art#quoteForm">Ask for a quote</a>.</p>
+</section>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+"""
+
+
+def stone_portraits_html():
+    from make_thumbs import thumb_path
+    cards = []
+    for slug, name, details in STONE_PORTRAITS:
+        src = 'img/products/stone/mosaic-%s.jpg' % slug
+        cards.append(
+            '    <article class="mosaic-card">\n'
+            '      <a href="%s" class="mosaic-image glightbox" data-gallery="portraits" data-glightbox="title: %s">'
+            '<img %s alt="%s, natural stone mosaic portrait" loading="lazy" width="400" height="400"></a>\n'
+            '      <h3>%s</h3>\n'
+            '      <p class="mosaic-details">%s</p>\n'
+            '      <p class="mosaic-price">Price on request</p>\n'
+            '    </article>' % (thumb_path(src, 1600), name,
+                                srcset_attrs(src, '(max-width: 600px) 46vw, 220px'), name, name, details))
+    custom = ('family-portrait', 'personalized-portrait')
+    keys = [slug for slug, _, _ in STONE_PORTRAITS]
+    main = [c for k, c in zip(keys, cards) if k not in custom]
+    own = [c for k, c in zip(keys, cards) if k in custom]
+    return STONE_SECTION % ('\n'.join(main), '\n'.join(own))
+
+
 CATALOG = [
     {
         'slug': 'blinds', 'name': 'Blinds', 'icon': 'fa-window-maximize',
@@ -203,12 +271,13 @@ CATALOG = [
         'products': [
             {
                 'slug': 'natural-stone-art', 'nav': 'Natural Stone Art', 'name': 'Natural Stone Art', 'badge': 'One of a Kind',
-                'image': None, 'quote': 'Other', 'options': None,
+                'image': 'img/products/stone/mosaic-golden-lips.jpg', 'quote': 'Other', 'options': None,
                 'title': 'Natural Stone Art | Home Accents | Solenne Home Toronto',
                 'meta': 'Handcrafted natural stone art pieces, each with its own veining, texture and character. Home accents by Solenne Home, Toronto.',
-                'summary': 'Handcrafted art pieces in natural stone, each with its own veining, texture and character.',
-                'body': ['Each piece is made from natural stone, so no two are alike. Ask us about available pieces during your in-home estimation.'],
-                'ideal': ['Living rooms and entryways', 'Statement walls', 'A finishing touch for a new room'],
+                'summary': 'Handcrafted natural stone mosaics, from iconic portraits to a personal piece made from your own photo.',
+                'body': ['Every mosaic is set by hand from small pieces of natural stone, so no two are exactly alike. The colours and veining of the stone give each portrait a depth that print or paint cannot match.', 'Browse the collection below, or send us a photo of your family, a loved one or a favourite place and we will have it made as a one-of-a-kind stone portrait.'],
+                'ideal': ['Living rooms and entryways', 'Statement walls', 'Anniversary, birthday and family gifts'],
+                'extra': stone_portraits_html(),
             },
             {
                 'slug': 'custom-cushions', 'nav': 'Custom Cushions', 'name': 'Custom Cushions', 'badge': 'Made to Match',
