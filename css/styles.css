@@ -2953,3 +2953,25 @@ body {
        characters appear in emphasised lines (only roman faces are loaded). */
     font-synthesis: style;
 }
+
+/* Hero line 2: same upright Cormorant letters, slanted explicitly so the
+   emphasis shows in every browser. The gradient sits on the slanted span. */
+body .hero-title .line-2 {
+    font-style: normal;
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    filter: none;
+    padding-right: 0;
+}
+
+body .hero-title .line-2 .slant {
+    display: inline-block;
+    transform: skewX(-12deg);
+    padding-right: 0.12em;
+    background: linear-gradient(135deg, #f8e7b4, #e2bb52);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45));
+}
