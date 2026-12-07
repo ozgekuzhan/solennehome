@@ -218,7 +218,7 @@ CATALOG = [
             },
             {
                 'slug': 'decorative-drapery', 'nav': 'Decorative Drapery', 'name': 'Decorative Drapery', 'badge': 'Statement Pieces',
-                'image': None, 'quote': 'Curtains', 'options': None,
+                'image': 'img/products/decorative-drapery.jpg', 'quote': 'Curtains', 'options': None,
                 'title': 'Decorative Drapery in Toronto | Custom Window Treatments | Solenne Home',
                 'meta': 'Custom decorative drapery in Toronto: layered panels, patterns and refined headings that frame your windows. Free in-home estimation.',
                 'summary': 'Layered panels, bold patterns and refined headings designed to frame a window and finish the room.',
