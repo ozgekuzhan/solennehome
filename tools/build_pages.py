@@ -94,7 +94,7 @@ CATALOG = [
             },
             {
                 'slug': 'roman-blinds', 'nav': 'Roman Blinds', 'name': 'Roman Blinds', 'badge': 'Tailored Classic',
-                'image': None, 'quote': 'Roman Shades', 'options': LF_BO,
+                'image': 'img/products/roman-blinds.jpg', 'quote': 'Roman Shades', 'options': LF_BO,
                 'title': 'Roman Blinds in Toronto | Custom Fabric Roman Shades | Solenne Home',
                 'meta': 'Custom roman blinds in Toronto, in light filtering or blackout fabrics. Soft fabric folds with a tailored finish, made to measure and installed.',
                 'summary': 'Soft fabric folds that stack neatly as they rise, bringing the warmth of drapery with the tidy profile of a blind.',
@@ -106,7 +106,7 @@ CATALOG = [
             },
             {
                 'slug': 'motorized-blinds', 'nav': 'Motorized Blinds', 'name': 'Motorized Blinds', 'badge': 'Effortless Control',
-                'image': None, 'quote': 'Motorized Window Coverings', 'options': None,
+                'image': 'img/products/motorized-blinds.jpg', 'quote': 'Motorized Window Coverings', 'options': None,
                 'title': 'Motorized Blinds in Toronto | Remote, App & Smart Home | Solenne Home',
                 'meta': 'Motorized zebra, roller, screen and roman blinds in Toronto. Control them by remote, wall switch, phone or schedule. Free in-home estimation.',
                 'summary': 'Any of our blinds, raised and lowered at the touch of a remote, a wall switch, your phone or a schedule you set once.',
@@ -182,7 +182,7 @@ CATALOG = [
         'products': [
             {
                 'slug': 'motorized-products', 'nav': 'Motorized Products', 'name': 'Motorized Products', 'badge': 'Smart Home Ready',
-                'image': None, 'quote': 'Motorized Window Coverings', 'options': None,
+                'image': 'img/products/motorized-blinds.jpg', 'quote': 'Motorized Window Coverings', 'options': None,
                 'title': 'Motorized Products in Toronto | Motors, Remotes & Smart Control | Solenne Home',
                 'meta': 'Battery or hard-wired motors, remotes, wall switches and smart-home control for blinds and curtains in Toronto. Installed by Solenne Home.',
                 'summary': 'Battery or hard-wired motors, remotes, wall switches and smart-home integration for blinds and curtains throughout your home.',
