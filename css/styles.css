@@ -2949,5 +2949,7 @@ body .hero-title .line-2 {
 }
 
 body {
-    font-synthesis: none;
+    /* No faux bold; italics are the upright letters slanted, so the same
+       characters appear in emphasised lines (only roman faces are loaded). */
+    font-synthesis: style;
 }
