@@ -281,7 +281,7 @@ CATALOG = [
             },
             {
                 'slug': 'custom-cushions', 'nav': 'Custom Cushions', 'name': 'Custom Cushions', 'badge': 'Made to Match',
-                'image': None, 'quote': 'Other', 'options': None,
+                'image': 'img/products/custom-cushions.jpg', 'quote': 'Other', 'options': None,
                 'title': 'Custom Cushions | Matching Fabrics | Solenne Home Toronto',
                 'meta': 'Custom cushions sewn from the same premium fabrics as your curtains, for a cohesive, designer-finished room. Solenne Home, Toronto.',
                 'summary': 'Cushions sewn from the same premium fabrics as your curtains, for a cohesive, designer-finished room.',
