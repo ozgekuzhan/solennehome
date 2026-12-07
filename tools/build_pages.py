@@ -601,6 +601,8 @@ def main():
     for file, active in [('index.html', 'home'), ('contact.html', 'contact'), ('gallery.html', 'projects'), ('privacy-policy.html', None)]:
         update_nav_in(file, active)
     build_sitemap(['', 'products.html'] + written + ['gallery.html', 'contact.html', 'privacy-policy.html'])
+    import cache_bust
+    cache_bust.main()
     print('Built products.html and', len(written), 'pages:', ', '.join(written))
 
 
